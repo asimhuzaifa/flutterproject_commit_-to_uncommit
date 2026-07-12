@@ -16,7 +16,7 @@ class MyApp extends StatelessWidget {
         appBar: AppBar(
           backgroundColor: Colors.blue,
           centerTitle: true,
-          title: Text("My Topic Commit to Uncommits",style: TextStyle(fontSize: 40),),
+          title: Text("My Topic Commit to Uncommit",style: TextStyle(fontSize: 40),),
         ),
         body: Center(
           child: Column(
@@ -33,7 +33,7 @@ class MyApp extends StatelessWidget {
                 ),
                 
                 child: Center(
-                  child: Text("Hello "),
+                  child: Text("Branch Two  ",style: TextStyle(fontSize: 30,color: Colors.lightGreen),),
                 ),
               )
             ],
